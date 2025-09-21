@@ -1,0 +1,46 @@
+1. Create JAVA Application where we have one class, it contains one non-static method like Display, which is going to return nothing and does not have any formal parameters, this method has to print any user-friendly message on the console while we invoke this method under the main method. (CallingMethod.java)
+
+2. Create JAVA Application where we have one class, it contains one non-static method like display, it contains one parameter like String, which is going to print the value of the string, this method is going to return nothing then, invoke this method under the main method. (S.java)
+
+3. Create Java Application where we have one class, it contains one non-static method like Display having parameter boolean, it has to print the value of boolean and it is going to return nothing then invoke this method under the main method. (Google.java)
+
+4. Create a java application where we have one class it contains one non-static method display having a parameter integer, it has to print the value of an integer. and which is going to return nothing then invoke this method under the main method by providing dynamic input. (R.java)
+
+5. Create Java Application where we have one class it contains one non-static method m1 having a parameter integer and it is going to return an integer value and then, invoke this method under the main method by providing dynamic input. (Integral.java)
+
+6. Create Java Application where we have one class, it contains one static method like m2, having parameter String and it is going to return String value then invoke this method under main by providing dynamic input (W.java)
+
+7. Create a Java Application where we have one class, it contains a non static method m1 having parameter String and returns nothing. A static method m2 having parameter integer and returns nothing. Both methods have to print the value of parameter. Then invoke both the methods under main method.
+
+8. Create a java application where we have one class, it contains a non static method m1 having parameter float and returns nothing. A static method m2 having parameter integer returns nothing. A non static method m3 having parameter boolean returns nothing. Then invoke all these methods under main by providing dynamic inputs.
+
+9. Create Java Application where we have one class it contains one non-static method m1 having parameters float and string, it has to print both values and it returns nothing, one static method m2 having parameters boolean and long, has to print both values and it returns nothing, one non-static method m3 having parameters character and integer, it has to print both values and it returns nothing then invoke all these methods under the main by providing dynamic inputs. (Mixed.java)
+
+10. Create a Java Application where we have one class, it contains one nonstatic method m1 with parameter int and returns a boolean value, and a static method m2 with parameter float and returns a character value, then invoke both the methods under the main method by providing dynamic inputs.
+
+11. Create a Java Application where we have one class, it contains methods like static m1 having parameter boolean which is going to return a boolean value. non-static method m2 having parameter character which is going to return character value. static method m3 having parameter double which is going to return a double value. non-static method m4 having parameter long which is going to return a long value. static method m5 having parameter float which is going to return float value non-static method m6 having parameter String which is going to return String value. then invoke all these methods under the main method by providing dynamic inputs. (Mixture.java)
+
+12. Create one java application where we have one class it contains one non-static method m1 having parameter character and it is going to return a boolean value, invoke this method under main by providing dynamic input. (Priya.java)
+
+13. Create a java application where we have one class it contains one nonstatic method m1 having the parameter String and is going to return an integer value, and a static method m2 having the parameter boolean and it is going to return a float value, a non-static method m3 having parameter character and it is going to return a double value, then invoke all these methods under the main by providing dynamic inputs for both parameters and return types. (Blah.java)
+
+14. Create a java application where we have one class, it contains one non-static method like m1 having a parameter integer and is going to return nothing, the nonstatic method m2 has a parameter string and it is going to return nothing, nonstatic method m3 has a parameter float and it returns nothing, nonstatic method m4 having parameter boolean and it is going to return nothing, nonstatic method m5 having parameter double and it returns nothing. then invoke m1 method under m2, m2 method under m3, m3 under m4, m4 under m5 and m5 under main method by providing dynamic input (Shashi.java)
+
+15. Create a java application where we have one class, it contains the methods like nonstatic method m1 having a parameter string and it is going to return a float value, static method m2 having a parameter character and it is going to return a boolean value, nonstatic method m3 having a parameter integer and it is going to return double value, static method m4 having parameter boolean and it is going to return an integer value. then invoke m1 under m2, m2 under m3, m3 under m4, m4 under the main method by providing dynamic inputs.
+
+
+
+
+
+
+
+
+
+1. Create a Java Application where we have one class, it contains a default constructor, and it has to display any user-friendly message on the console while we invoke this under the main method. (A.java)
+2. Create a Java Application, where we have one class, it contains one parameterized constructor, a parameter like String then it has to print the value of the string while we invoke this under main by providing dynamic inputs (B.java)
+3. Create a Java Application where we have one class, it contains a default constructor, Single parameterized constructor, double parameterized constructor, and Tripple parameterized constructor. invoke all these constructors under the main by giving dynamic inputs. (C.java)
+4. Create a java application where we have one employee, they have to display the details emp ID, name, salary, designation, and mobile number by using the parameterized constructor, then invoke the constructor under main by providing dynamic inputs. (Employee.java)
+5. Create a java app where we have one class, it contains a default constructor, double parameterized constructor, Tripple parameterized constructor, methods like m1, m2, and m3 with parameters and return types then invoke all constructors under main by providing dynamic inputs, invoke m1 under default constructor, m2 under double parameterized constructor and m3 under Tripple parameterized constructor by giving dynamic inputs. (D.java)
+6. Create a Java Application where we have one static variable integer, two non static variables boolean and double, one non static method with parameter char and returns long value, a default constructor and a parameterized constructor. then invoke all the properties under main by providing dynamic inputs.
+7. Create a java application where we need to create any two constructors and then invoke any one constructor under the main method from there it has to invoke the remaining constructor. (E.java)
+8. Create a java application where we need to create one object-parameterized constructor, it has to display a user-friendly message on the console when we invoke this constructor under the main method. (OPC.java)

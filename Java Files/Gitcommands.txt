@@ -1,0 +1,75 @@
+git
+
+ls //list all the files in the folder
+mkdir project // creates a file named project in the folder
+
+cd project //changes the directory of the folder
+git init
+ls -a // shows us all the hidden files
+ls .git //to see what is inside the folder
+
+//to create a new file (Linux)
+touch names.txt //names.txt file is been created in the folder
+
+git status // shows the status of the files.
+untracked file: 
+git add . //
+git add names.txt //
+git commit -m "names.txt file is added" 
+vi names.txt
+/* Enter data 1
+2
+3
+4
+5
+*/
+cat names.txt //displays the things which are available in the file
+git status
+git restore --staged names.txt
+git log //shows the whole history of the project.
+rm -rf names.txt // file is deleted
+git add .
+git commit -m "message"
+git log
+
+git reset f4954ce65f004560ff74be82257
+git log
+git status
+
+touch surnames.txt
+git add .
+git status
+
+vi surnames.txt
+
+--INSERT--
+Nagendar
+touch houses.txt
+git status
+git stash 
+
+cat names.txt
+
+git stash pop
+git stash clear
+
+
+connect git and github:
+git remote add origin https://github.com/nagendarr/file-name
+git remote -v
+git push origin master
+touch hotel.txt
+git add .
+git commit -m "message"
+touch rollno.txt
+
+vi rollno.txt
+12341234
+git status
+
+git log
+
+ls.git
+git branch feature
+
+learngitbranching.js.org
